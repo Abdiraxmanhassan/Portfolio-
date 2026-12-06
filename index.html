@@ -41,6 +41,36 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 @media(max-width:800px){.navlinks{background:rgba(8,22,43,.84);backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%);border-bottom:1px solid var(--glass-edge)}}
 @media(prefers-reduced-transparency:reduce){.topbar,.card,.skill,.fact,.timeline-item,.contact-form,.float-card{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(10,28,50,.96)}}
 
+
+/* FULL LIQUID GLASS — apply the glass material consistently across the whole site */
+:root{--glass-base:rgba(215,244,255,.075);--glass-mid:rgba(215,244,255,.115);--glass-border:rgba(210,245,255,.25);--glass-glow:rgba(69,229,242,.16)}
+html{background:#061326}
+body{background:linear-gradient(135deg,#061326 0%,#0a1d38 48%,#07152a 100%);background-attachment:fixed}
+body:before{z-index:-2;background:radial-gradient(ellipse at 12% 12%,rgba(34,190,221,.22),transparent 33%),radial-gradient(ellipse at 88% 24%,rgba(83,123,245,.2),transparent 36%),radial-gradient(ellipse at 52% 90%,rgba(36,160,194,.13),transparent 38%)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.035),transparent 28%,rgba(255,255,255,.018) 58%,transparent 78%);opacity:.9}
+.topbar,footer{background:rgba(7,20,39,.42);backdrop-filter:blur(32px) saturate(190%);-webkit-backdrop-filter:blur(32px) saturate(190%);border-color:rgba(220,248,255,.2);box-shadow:0 10px 35px rgba(0,0,0,.14)}
+.section{border-top:1px solid rgba(220,248,255,.12)}
+.section-heading{padding:26px 20px;border:1px solid rgba(220,248,255,.14);border-radius:24px;background:linear-gradient(135deg,rgba(255,255,255,.085),rgba(255,255,255,.025));backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.19),0 18px 45px rgba(0,0,0,.12)}
+.hero-copy,.about-copy,.contact-copy{padding:28px;border:1px solid rgba(220,248,255,.13);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.018));backdrop-filter:blur(22px) saturate(165%);-webkit-backdrop-filter:blur(22px) saturate(165%);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 20px 50px rgba(0,0,0,.12)}
+.hero{gap:48px}
+.visual:before{border-color:rgba(160,244,255,.38);box-shadow:0 0 55px rgba(69,229,242,.08)}
+.portrait,.about-image{background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(40,126,165,.12));border:1px solid rgba(225,250,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 25px 65px rgba(0,0,0,.28)}
+.card,.skill,.fact,.timeline-item,.contact-form,.float-card{background:linear-gradient(145deg,rgba(232,250,255,.13),rgba(190,228,255,.035));border:1px solid rgba(220,248,255,.25);backdrop-filter:blur(30px) saturate(185%);-webkit-backdrop-filter:blur(30px) saturate(185%);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),inset 0 -1px 0 rgba(255,255,255,.045),0 18px 48px rgba(0,0,0,.2)}
+.card:before,.skill:before,.fact:before,.timeline-item:before,.contact-form:before,.float-card:before{content:"";position:absolute;left:0;right:0;top:0;height:42%;background:linear-gradient(180deg,rgba(255,255,255,.085),transparent);pointer-events:none;border-radius:inherit}
+.card:hover,.skill:hover,.fact:hover,.timeline-item:hover{transform:translateY(-5px);border-color:rgba(126,244,250,.58);box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 22px 60px rgba(0,0,0,.25),0 0 30px rgba(69,229,242,.12)}
+.skill{border-radius:18px}
+.skill-mark,.card-icon{background:linear-gradient(145deg,rgba(95,233,245,.25),rgba(103,151,255,.1));border:1px solid rgba(220,250,255,.24);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 20px rgba(0,0,0,.12)}
+.tag{background:rgba(180,239,255,.09);border:1px solid rgba(220,248,255,.22);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.btn,.nav-cta,.menu-btn{background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.045));border:1px solid rgba(220,248,255,.26);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 8px 24px rgba(0,0,0,.14)}
+.btn-primary{background:linear-gradient(135deg,rgba(91,239,245,.92),rgba(80,163,244,.84));border-color:rgba(205,255,255,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.58),0 10px 30px rgba(54,205,230,.22)}
+.contact-form input,.contact-form textarea{background:rgba(3,17,34,.34);border:1px solid rgba(220,248,255,.2);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 1px 5px rgba(0,0,0,.12)}
+.contact-form input:focus,.contact-form textarea:focus{background:rgba(8,30,51,.52);border-color:rgba(103,239,248,.65);box-shadow:0 0 0 3px rgba(69,229,242,.1),inset 0 1px 5px rgba(0,0,0,.12)}
+.navlinks a{transition:color .2s,text-shadow .2s}
+.navlinks a:hover,.navlinks a.active{color:#9af7ff;text-shadow:0 0 16px rgba(69,229,242,.38)}
+.float-card{background:rgba(9,32,55,.58);backdrop-filter:blur(32px) saturate(200%);-webkit-backdrop-filter:blur(32px) saturate(200%)}
+@media(max-width:800px){.hero-copy,.about-copy,.contact-copy{padding:22px}.section-heading{padding:22px 15px}.navlinks{background:rgba(7,20,39,.72);backdrop-filter:blur(32px) saturate(190%);-webkit-backdrop-filter:blur(32px) saturate(190%);border-bottom:1px solid rgba(220,248,255,.22)}}
+@media(prefers-reduced-transparency:reduce){.topbar,footer,.section-heading,.hero-copy,.about-copy,.contact-copy,.card,.skill,.fact,.timeline-item,.contact-form,.float-card,.btn,.nav-cta{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(9,27,49,.97)}}
+
 </style>
 </head>
 <body>
