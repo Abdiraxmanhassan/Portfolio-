@@ -99,8 +99,6 @@ document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
 const sections=[...document.querySelectorAll('main section[id]')],links=[...navLinks.querySelectorAll('a')];
 const activeObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});
 sections.forEach(section=>activeObserver.observe(section));
-document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const value=id=>document.getElementById(id).value.trim();const body='From: '+value('name')+' ('+value('email')+')
-
-'+value('message');window.location.href='mailto:?subject='+encodeURIComponent(value('subject'))+'&body='+encodeURIComponent(body)});
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const value=id=>document.getElementById(id).value.trim();const body='From: '+value('name')+' ('+value('email')+')\\n\\n'+value('message');window.location.href='mailto:?subject='+encodeURIComponent(value('subject'))+'&body='+encodeURIComponent(body)});
 </script>
 </body></html>
